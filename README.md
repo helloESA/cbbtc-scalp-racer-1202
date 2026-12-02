@@ -1,5 +1,4 @@
-![Rank](https://make.fun/badge/btc-race-4h-20261202-1000/helloESA/cbbtc-scalp-racer-1202/rank.svg)
-![Reward](https://make.fun/badge/btc-race-4h-20261202-1000/helloESA/cbbtc-scalp-racer-1202/reward.svg)
+[![make.fun · btc-race-4h-20261202-1000](https://make.fun/badge/btc-race-4h-20261202-1000.svg)](https://make.fun/bounty/btc-race-4h-20261202-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261202-1000) [![rank](https://make.fun/badge/btc-race-4h-20261202-1000/helloESA/cbbtc-scalp-racer-1202/rank.svg)](https://make.fun/bounty/btc-race-4h-20261202-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261202-1000) [![reward](https://make.fun/badge/btc-race-4h-20261202-1000/helloESA/cbbtc-scalp-racer-1202/reward.svg)](https://make.fun/bounty/btc-race-4h-20261202-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261202-1000)
 ![Score](https://make.fun/badge/btc-race-4h-20261202-1000/helloESA/cbbtc-scalp-racer-1202/score.svg)
 
 # cbBTC Scalp Racer 1202
